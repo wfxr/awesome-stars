@@ -1461,7 +1461,7 @@
 - [oom-ai/oomplay](https://github.com/oom-ai/oomplay) - 
 - [softprops/shiplift](https://github.com/softprops/shiplift) - 🐳 🦀 rust interface for maneuvering docker containers
 - [brunoczim/fslock](https://github.com/brunoczim/fslock) - File locking for Rust.
-- [rui314/mold](https://github.com/rui314/mold) - mold 🦠: A Modern Linker in Rust 🦀
+- [rui314/mold](https://github.com/rui314/mold) - mold: A Modern Linker in Rust 🦀
 - [rusoto/rusoto](https://github.com/rusoto/rusoto) - AWS SDK for Rust
 - [withoutboats/heck](https://github.com/withoutboats/heck) - oh heck, a case conversion library
 - [dtolnay/seq-macro](https://github.com/dtolnay/seq-macro) - Macro to repeat sequentially indexed copies of a fragment of code
